@@ -2,7 +2,7 @@ import 'package:equatable/equatable.dart';
 import '../models/task.dart';
 
 /// Tipe filter yang tersedia (semua, yang belum selesai, atau yang selesai).
-enum FilterType { All, Active, Completed }
+enum FilterType { all, active, completed }
 
 /// State yang dikeluarkan oleh [TaskBloc].
 /// Menyimpan:
@@ -16,7 +16,7 @@ class TaskState extends Equatable {
   /// Filter aktif (semula All).
   final FilterType filter;
 
-  const TaskState({this.allTasks = const [], this.filter = FilterType.All});
+  const TaskState({this.allTasks = const [], this.filter = FilterType.all});
 
   /// Menghasilkan daftar Task berdasarkan filter saat ini.
   /// - Jika All → kembalikan semua
@@ -24,12 +24,11 @@ class TaskState extends Equatable {
   /// - Jika Completed → hanya yang isCompleted == true
   List<Task> get filteredTasks {
     switch (filter) {
-      case FilterType.Active:
+      case FilterType.active:
         return allTasks.where((t) => !t.isCompleted).toList();
-      case FilterType.Completed:
+      case FilterType.completed:
         return allTasks.where((t) => t.isCompleted).toList();
-      case FilterType.All:
-      default:
+      case FilterType.all:
         return List.unmodifiable(allTasks);
     }
   }

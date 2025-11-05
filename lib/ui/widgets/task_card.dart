@@ -26,11 +26,11 @@ class TaskCard extends StatelessWidget {
     // Fungsi bantu untuk menyesuaikan teks label prioritas
     String priorityText(PriorityLevel priority) {
       switch (priority) {
-        case PriorityLevel.Low:
+        case PriorityLevel.low:
           return 'Low';
-        case PriorityLevel.Medium:
+        case PriorityLevel.medium:
           return 'Medium';
-        case PriorityLevel.High:
+        case PriorityLevel.high:
           return 'High';
       }
     }
@@ -38,11 +38,11 @@ class TaskCard extends StatelessWidget {
     // Fungsi bantu untuk memberikan warna background label prioritas
     Color priorityColor(PriorityLevel priority) {
       switch (priority) {
-        case PriorityLevel.Low:
+        case PriorityLevel.low:
           return Colors.green.shade300;
-        case PriorityLevel.Medium:
+        case PriorityLevel.medium:
           return Colors.purple.shade300;
-        case PriorityLevel.High:
+        case PriorityLevel.high:
           return Colors.red.shade300;
       }
     }

@@ -37,11 +37,11 @@ class PriorityPicker extends StatelessWidget {
     // Fungsi bantu mengembalikan teks dan warna berdasarkan level
     String text(PriorityLevel level) {
       switch (level) {
-        case PriorityLevel.Low:
+        case PriorityLevel.low:
           return 'Low';
-        case PriorityLevel.Medium:
+        case PriorityLevel.medium:
           return 'Medium';
-        case PriorityLevel.High:
+        case PriorityLevel.high:
           return 'High';
       }
     }
@@ -50,11 +50,11 @@ class PriorityPicker extends StatelessWidget {
       if (isSelected) {
         // Warna solid saat dipilih
         switch (level) {
-          case PriorityLevel.Low:
+          case PriorityLevel.low:
             return Colors.red.shade200;
-          case PriorityLevel.Medium:
+          case PriorityLevel.medium:
             return Colors.purple.shade300;
-          case PriorityLevel.High:
+          case PriorityLevel.high:
             return Colors.green.shade300;
         }
       }
@@ -99,9 +99,9 @@ class PriorityPicker extends StatelessWidget {
 
     return Row(
       children: [
-        buildButton(PriorityLevel.Low),
-        buildButton(PriorityLevel.Medium),
-        buildButton(PriorityLevel.High),
+        buildButton(PriorityLevel.low),
+        buildButton(PriorityLevel.medium),
+        buildButton(PriorityLevel.high),
       ],
     );
   }

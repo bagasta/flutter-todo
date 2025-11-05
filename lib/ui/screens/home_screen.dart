@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:todo/ui/screens/update_task_screen.dart';
+import 'update_task_screen.dart';
 
 import '../../blocs/task_bloc.dart';
 import '../../blocs/task_event.dart';
 import '../../blocs/task_state.dart';
-import '../../models/task.dart';
-import '../widgets/task_card.dart';
 import '../widgets/filter_button.dart';
+import '../widgets/task_card.dart';
 import 'add_task_screen.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -93,30 +92,30 @@ class HomeScreen extends StatelessWidget {
                         children: [
                           FilterButton(
                             label: 'All',
-                            isSelected: state.filter == FilterType.All,
+                            isSelected: state.filter == FilterType.all,
                             onTap: () {
                               context.read<TaskBloc>().add(
-                                const ChangeFilterEvent(FilterType.All),
+                                const ChangeFilterEvent(FilterType.all),
                               );
                             },
                           ),
                           const SizedBox(width: 8),
                           FilterButton(
                             label: 'Active',
-                            isSelected: state.filter == FilterType.Active,
+                            isSelected: state.filter == FilterType.active,
                             onTap: () {
                               context.read<TaskBloc>().add(
-                                const ChangeFilterEvent(FilterType.Active),
+                                const ChangeFilterEvent(FilterType.active),
                               );
                             },
                           ),
                           const SizedBox(width: 8),
                           FilterButton(
                             label: 'Completed',
-                            isSelected: state.filter == FilterType.Completed,
+                            isSelected: state.filter == FilterType.completed,
                             onTap: () {
                               context.read<TaskBloc>().add(
-                                const ChangeFilterEvent(FilterType.Completed),
+                                const ChangeFilterEvent(FilterType.completed),
                               );
                             },
                           ),

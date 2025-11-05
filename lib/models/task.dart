@@ -1,7 +1,7 @@
 import 'package:equatable/equatable.dart';
 
 /// Level prioritas tugas
-enum PriorityLevel { Low, Medium, High }
+enum PriorityLevel { low, medium, high }
 
 /// Model Task untuk menyimpan detail satu tugas
 class Task extends Equatable {
@@ -31,7 +31,7 @@ class Task extends Equatable {
     required this.title,
     this.description,
     this.isCompleted = false,
-    this.priority = PriorityLevel.Low,
+    this.priority = PriorityLevel.low,
   }) : id = id ?? DateTime.now().millisecondsSinceEpoch.toString();
 
   /// copyWith untuk memudahkan membuat salinan Task dengan beberapa field diubah

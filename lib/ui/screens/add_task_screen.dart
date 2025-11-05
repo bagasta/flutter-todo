@@ -19,7 +19,7 @@ class _AddTaskScreenState extends State<AddTaskScreen> {
 
   String _title = '';
   String? _description;
-  PriorityLevel _selectedPriority = PriorityLevel.Low;
+  PriorityLevel _selectedPriority = PriorityLevel.low;
 
   @override
   Widget build(BuildContext context) {
